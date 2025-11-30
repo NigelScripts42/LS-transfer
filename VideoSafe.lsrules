@@ -1,0 +1,106 @@
+{
+  "description" : "",
+  "name" : "VideoSafe",
+  "rules" : [
+    {
+      "action" : "allow",
+      "process" : "\/Applications\/Downie 4.app\/Contents\/MacOS\/Downie 4",
+      "remote-domains" : "okcdn.ru"
+    },
+    {
+      "action" : "allow",
+      "process" : "\/Applications\/Downie 4.app\/Contents\/MacOS\/Downie 4",
+      "remote-domains" : "videotanz.ru"
+    },
+    {
+      "action" : "allow",
+      "process" : "\/Applications\/Downie 4.app\/Contents\/MacOS\/Downie 4",
+      "remote-domains" : "vk.com"
+    },
+    {
+      "action" : "deny",
+      "process" : "\/Applications\/Downie 4.app\/Contents\/MacOS\/Downie 4",
+      "remote" : "any"
+    },
+    {
+      "action" : "allow",
+      "process" : "\/Applications\/Parallels Toolbox.app\/Contents\/Applications\/Download Video.app\/Contents\/MacOS\/Download Video",
+      "remote-domains" : "okcdn.ru"
+    },
+    {
+      "action" : "allow",
+      "process" : "\/Applications\/Parallels Toolbox.app\/Contents\/Applications\/Download Video.app\/Contents\/MacOS\/Download Video",
+      "remote-domains" : "videotanz.ru"
+    },
+    {
+      "action" : "allow",
+      "process" : "\/Applications\/Parallels Toolbox.app\/Contents\/Applications\/Download Video.app\/Contents\/MacOS\/Download Video",
+      "remote-domains" : "vk.com"
+    },
+    {
+      "action" : "deny",
+      "process" : "\/Applications\/Parallels Toolbox.app\/Contents\/Applications\/Download Video.app\/Contents\/MacOS\/Download Video",
+      "remote" : "any"
+    },
+    {
+      "action" : "allow",
+      "process" : "\/Applications\/DuckDuckGo.app\/Contents\/MacOS\/DuckDuckGo",
+      "remote-domains" : "okcdn.ru"
+    },
+    {
+      "action" : "allow",
+      "process" : "\/Applications\/DuckDuckGo.app\/Contents\/MacOS\/DuckDuckGo",
+      "remote-domains" : "videotanz.ru"
+    },
+    {
+      "action" : "allow",
+      "process" : "\/Applications\/DuckDuckGo.app\/Contents\/MacOS\/DuckDuckGo",
+      "remote-domains" : "vk.com"
+    },
+    {
+      "action" : "deny",
+      "process" : "\/Applications\/DuckDuckGo.app\/Contents\/MacOS\/DuckDuckGo",
+      "remote" : "any"
+    },
+    {
+      "action" : "allow",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "remote-domains" : "okcdn.ru"
+    },
+    {
+      "action" : "allow",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "remote-domains" : "videotanz.ru"
+    },
+    {
+      "action" : "allow",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "remote-domains" : "vk.com"
+    },
+    {
+      "action" : "deny",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "remote" : "any"
+    },
+    {
+      "action" : "allow",
+      "process" : "identifier.TCG22P5KE4\/com.intego.virusbarrier.application",
+      "remote-domains" : "intego.com"
+    },
+    {
+      "action" : "allow",
+      "process" : "identifier.TCG22P5KE4\/com.intego.virusbarrier.application",
+      "remote-domains" : "integodownload.com"
+    },
+    {
+      "action" : "allow",
+      "process" : "identifier.TCG22P5KE4\/com.intego.virusbarrier.application",
+      "remote-domains" : "mixpanel.com"
+    },
+    {
+      "action" : "allow",
+      "process" : "identifier.TCG22P5KE4\/com.intego.virusbarrier.application.daemon.scanner",
+      "remote-domains" : "mixpanel.com"
+    }
+  ]
+}
